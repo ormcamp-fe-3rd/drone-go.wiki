@@ -91,7 +91,7 @@ Node.js, Express, Mysql, Axios, (AWS, AmazonEC2)
 
 ## 📑상세 페이지
 
-### 1. [프로젝트 일정 🔗](https://github.com/ormcamp-fe-3rd/swim360/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95) 
+### 1. [프로젝트 일정 🔗]() 
 ### 2. [컨벤션 및 파일구조 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%8C%8C%EC%9D%BC%EA%B5%AC%EC%A1%B0)
 ### 3. [멘토 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/%EB%A9%98%ED%86%A0%EB%A7%81)
 ### 4. [회의록 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
