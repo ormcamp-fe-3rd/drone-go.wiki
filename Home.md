@@ -93,7 +93,7 @@ Node.js, Express, Mysql, Axios, (AWS, AmazonEC2)
 ## 📑상세 페이지
 
 ### 1. [프로젝트 일정 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/%F0%9F%93%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95) 
-### 2. [컨벤션 및 파일구조 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%8C%8C%EC%9D%BC%EA%B5%AC%EC%A1%B0)
+### 2. [컨벤션 및 파일구조 🔗](hhttps://github.com/ormcamp-fe-3rd/drone-go/wiki/2.%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%ED%8C%8C%EC%9D%BC%EA%B5%AC%EC%A1%B0)
 ### 3. [멘토링 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/3.%EB%A9%98%ED%86%A0%EB%A7%81)
 ### 4. [회의록 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/4.%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ### 5. [개발 중 문제 및 해결 경험 🔗](https://github.com/ormcamp-fe-3rd/drone-go/wiki/5.%EC%96%B4%EB%A0%A4%EC%9B%80-%ED%95%B4%EA%B2%B0-%EA%B2%BD%ED%97%98)
