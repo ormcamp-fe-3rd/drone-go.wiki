@@ -35,12 +35,15 @@
 <img src="https://img.shields.io/badge/CSS-563d7c?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=Typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=black"/><br/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=black"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/amazons3-569A31?style=for-the-badge&logo=amazones3&logoColor=white" /><br/>
 <img src="https://img.shields.io/badge/React Three Fiber-000000?style=for-the-badge&logo=Three.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=for-the-badge&logo=Tailwind CSS&logoColor=white"/>
 <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcn/ui&logoColor=white"/>
-<img src="https://img.shields.io/badge/amazons3-569A31?style=for-the-badge&logo=amazones3&logoColor=white" />
+<img src="https://img.shields.io/badge/Cesium-6CADDF?style=for-the-badge&logo=Cesium&logoColor=white" />
+<img src="https://img.shields.io/badge/mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white" />
+<img src="https://img.shields.io/badge/GSAP-71E364?style=for-the-badge&logo=GSAP&logoColor=white" />
 
 </a>
 
